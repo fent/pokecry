@@ -1,5 +1,8 @@
 # pokecry
 
+[![ci](https://github.com/fent/pokecry/actions/workflows/ci.yml/badge.svg)](https://github.com/fent/pokecry/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/fent/pokecry/branch/main/graph/badge.svg)](https://codecov.io/gh/fent/pokecry)
+
 Pokecry is a simple web game in which you can try guessing Who's That Pokemon based on their cry from the games.
 
 ![game preview](media/social-preview.png)
