@@ -29,6 +29,8 @@ body {
 button {
   font: inherit;
   color: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .content {
@@ -136,6 +138,7 @@ button {
   background: var(--ink);
   color: var(--paper);
   cursor: pointer;
+  -webkit-user-select: none;
   user-select: none;
 }
 
